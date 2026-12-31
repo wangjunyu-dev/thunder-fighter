@@ -9,7 +9,7 @@
 [![Canvas](https://img.shields.io/badge/Render-Canvas%202D-E34F26)](#)
 [![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
-**在线试玩**：开启 GitHub Pages 后访问 `https://18179345965.github.io/thunder-fighter/`
+**在线试玩**：开启 GitHub Pages 后访问 `https://wangjunyu-dev.github.io/thunder-fighter/`
 
 ## 玩法
 
